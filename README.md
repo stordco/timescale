@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained.** It is an unmodified fork of [davydog187/timescale](https://github.com/davydog187/timescale) with no Stord changes. Use the upstream project instead.
+
 # Timescale
 
 [![Build Status](https://github.com/bitfo/timescale/workflows/CI/badge.svg?branch=main)](https://github.com/bitfo/timescale/actions) [![Hex pm](https://img.shields.io/hexpm/v/timescale.svg?style=flat)](https://hex.pm/packages/timescale) [![Hexdocs.pm](https://img.shields.io/badge/hex-docs-lightgreen.svg)](https://hexdocs.pm/timescale/)
